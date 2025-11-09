@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
+plots/out/
+.ui_cache/
+/dist/
+/build/
+
